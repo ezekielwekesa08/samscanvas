@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ <style>
+        body{
+            background: rgba(48, 132, 160, 0.671);
+            padding: 2%;
+        }
+         a{
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            color: brown;
+            margin: 0;
+        }
+        a:hover{
+            color: blanchedalmond;
+        }
+         button{
+             text-decoration: none;
+             color: #fff;
+             background: rgb(36,32,30);
+             margin: 26px 10px;
+             font-weight: bold;
+             padding: 3px 10px;
+             border-radius: 10px;
+             display: inline-block;
+         }
+         button:hover{
+            background-color: brown;
+         }
+        h1{
+            color: brown;
+            font-weight: bold;
+        }
+        .putIn input{
+            width: 250px;
+            height: 25px;
+            border-radius: 20px;
+            font-weight: bold;
+            padding-left: 10px;
+        }
+        a{
+            margin-left: 10px;
+        }
+    </style>
+<body>
+    <p>
+        <form action="#">
+            <h1><i>LOGIN HERE</i></h1>
+        <div class="putIn">
+            <input type="text" id="Username" placeholder="Enter Username" required><br><br>
+            <input type="password" id="password" placeholder="Enter Password" required><br>
+        </div>
+            <button>Login</button><a href="#" id="passWord" class="btn">Forgot Password</a><br>
+            <input type="checkbox" class="remember-me" id="remember-me">
+            <label for="remember-me">Remember me</label>
+            <p>Don't Have an Account <a href="/">SIGN UP</a> here</p>
+        </form>
+    </p>
+    <script>
+  document.getElementById("passWord").addEventListener("click", function(event) {
+    event.preventDefault();
+    window.open("ezekielwekesa08@gmail.com", "_blank");
+  });
+</script>
+</body>
+</html>

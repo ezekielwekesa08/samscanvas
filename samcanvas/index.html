@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>samscanvas@2025.co.ke</title>
+</head>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+}
+.main{
+width: 100%;
+background: rgba(48, 132, 160, 0.671);
+background-position: center;
+background-size: cover;
+height: 100vh;
+position: relative;
+font-family: sans-serif;
+}
+.navbar{
+    width: 86%;
+    display: flex;
+    margin: auto;
+    padding: 10px 0;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar.logo{
+    width: 160px;
+    cursor: pointer;
+    margin-top: -3%;
+    margin-left: -1%;
+}
+.logo{
+    width: 110px;
+    height: 110px;
+}
+ul{
+    margin-top: -4%;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+}
+ul li a{
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: brown;
+    margin: -3%;
+}
+ul li a:hover{
+    color: blanchedalmond;
+}
+.content{
+    margin-left: 7%;
+    margin-top: 6%;
+}
+.content h1{
+    font-size: 65px;
+    color: rgb(36,32,30);
+}
+.content h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+.content span{
+    color: brown;
+}
+.content a{
+    text-decoration: none;
+    color: #fff;
+    background: rgb(36,32,30);
+    margin: 26px 0;
+    padding: 6px 18px;
+    border-radius: 10px;
+    display: inline-block;
+}
+.content a:hover{
+    background: brown;
+}
+.image{
+    width: 30%;
+    height: 51%;
+    position: absolute;
+    right: 100px;
+    bottom: 0;
+}
+.image img{
+    position: absolute;
+    height: 140%;
+    left: -23%;
+    transform: translate(-55);
+    bottom: 12%;
+    transition: left 2s ease;
+    border-radius: 30px;
+}
+image:hover.Tent{
+    left: 55%;
+}
+#htmlHome{
+    background-color: rgba(48, 132, 160, 0.671);
+    background-size: cover;
+    margin: 0;
+    justify-content: space-between;
+    padding-left: 7%;
+    padding-top: 2%;
+    width: 93%;
+    height: 90vh;
+    position: relative;
+    font-family: sans-serif;
+}
+form{
+    padding-top: 10px;  
+    margin-top: 10px;
+    border-radius: 25px;
+    justify-content: center;
+    background-color: blueviolet;
+    width: 30%;
+    height: 70%;
+}
+#form.input{
+border-radius: 50px;
+}
+.footer{
+    margin-top: 13%;
+}
+</style>
+<body>
+ <div class="main">
+    <div class="navbar">
+        <img src="SAM LOGO.png" class="logo">
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="Price.html">PRICING</a></li>
+            <li><a href="Services.html">SERVICES</a></li>
+            <li><a href="Contact.html">CONTACT</a></li>
+            <li><a href="About.html">ABOUT</a></li>
+        </ul>
+    </div>
+    <div class="content">
+        <h3>Welcome To <span>SAMS CANVAS</span>.</h3>
+        <h1><span>T</span>ENT <span>D</span>ESIGNER</h1>
+        <h4>Tent designer along Lessos, Kitale-Kolongolo road <br>we make new tent 
+        car seat covers,canopy, lorry cover and offer <br> repair services. </h4>
+        <h2><span>#Best Tent Solution</span></h2>
+        <a href="#"id="signIn" class="btn"><b>Sign In</b></a>
+            <div class="footer">
+           <footer>
+             <p>© 2025 SamsCanvas. All rights reserved.</p>
+           </footer>
+            </div>
+    </div>
+    <div class="image">
+        <img src="automatic-pop-up-canopy-tent-674190.jpg" class="Tent">
+    </div>
+</div>
+<script>
+  document.getElementById("signIn").addEventListener("click", function(event) {
+    event.preventDefault();
+    window.open("sign.html", "_blank");
+  });
+</script>
+</body>
+</html>

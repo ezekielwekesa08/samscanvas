@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+        body{
+            background: rgba(48, 132, 160, 0.671);
+            padding: 2%;
+          }
+        .section{
+           font-size: 18px;
+           letter-spacing: 1px;
+           line-height: 24px;
+           margin-left: 2%;
+           margin-top: 2%;
+          }
+        section h2{
+           margin-left: 0;
+           color: brown;
+          }
+           button{
+             text-decoration: none;
+             color: #fff;
+             background: rgb(36,32,30);
+             margin: 26px 10px;
+             font-weight: bold;
+             padding: 3px 10px;
+             border-radius: 10px;
+             display: inline-block;
+         }
+         button:hover{
+            background-color: brown;
+         }
+          input{
+            width: 250px;
+            height: 25px;
+            border-radius: 20px;
+            font-weight: bold;
+            padding-left: 10px;
+        }
+        #message{
+          border-radius: 10px;
+          width: 250px;
+          height: 150px;
+          font-weight: bold;
+          font-weight: bold;
+          padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+ <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title center"><i>CONTACT US</i></h2>
+        <form id="contactForm" class="contact center" novalidate>
+          <div class="form-field">
+            <input type="text" id="name" name="name"placeholder="Enter Name" required>
+            <small class="error"></small>
+          </div><br>
+          <div class="form-field">
+            <input type="email"  id="email" name="email"placeholder="Enter Email" required>
+            <small class="error"></small>
+          </div><br>
+          <div class="form">
+            <textarea rows="5"  id="message" name="message" placeholder="Enter Message" required></textarea>
+          </div>
+          <button type="submit" class="btn"onclick="window.location.href='page2.html'">SEND</button>
+        </form>
+      </div>
+    </section>
+</body>
+</html>
+
+
+
+
